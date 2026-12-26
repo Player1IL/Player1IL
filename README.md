@@ -77,12 +77,20 @@ A full-stack login system with time-based one-time passwords, compatible with Go
 
 | Area | Tools |
 | :--- | :--- |
-| **Languages** | JavaScript, Python, Java, C#, C++, SQL |
+| **Programming languages** | JavaScript, Python, Java, C#, C++, SQL |
 | **Full-stack** | Node.js, Express, REST APIs, React, Next.js, HTML, CSS |
 | **Databases** | PostgreSQL, MySQL, MongoDB |
 | **Machine learning** | scikit-learn, Pandas |
 | **DevOps and cloud** | Docker, GitHub Actions, CI/CD, Google Cloud, Postman |
 | **Ways of working** | Agile, Jira, Confluence, AI-assisted development (Claude, ChatGPT, Copilot) |
+
+## Soft skills
+
+- **Leadership:** led a team of field IT agents
+- **Mentoring:** onboarded and trained new IT staff
+- **Teamwork:** built software in teams of two and three, and coordinated with logistics teams
+- **Communication:** supported end users and gave technical guidance to colleagues
+- **Problem solving:** analyzed workflow bottlenecks to reduce material waste
 
 ## Education
 
@@ -102,3 +110,11 @@ A full-stack login system with time-based one-time passwords, compatible with Go
 **Production Planning and Control Engineer**, Israel Defense Forces, MASH"A 7000 (mandatory service) · *Jun 2016 to Feb 2019*
 - Analyzed workflow bottlenecks and resource needs, reducing material waste
 - Coordinated production reports and materials lists with logistics teams
+
+## Languages
+
+| Language | Level |
+| :--- | :--- |
+| **Hebrew** | Native |
+| **Russian** | Native |
+| **English** | Fluent |
